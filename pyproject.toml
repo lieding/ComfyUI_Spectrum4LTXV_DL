@@ -1,0 +1,19 @@
+[project]
+name = "spectrum4ltxv_dl"
+description = "customized comfyui integration of Spectrum for LTXV by DL"
+version = "0.0.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/lieding/ComfyUI_Spectrum4LTXV_DL.git"
+#  Used by Comfy Registry https://comfyregistry.org
+
+[tool.comfy]
+PublisherId = "ding-lie"
+DisplayName = "ComfyUI_Spectrum4LTXV_DL"
+Icon = ""
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src", "configs", "custom_nodes"]
